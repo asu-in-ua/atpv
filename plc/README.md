@@ -18,6 +18,8 @@
 
 - [CODESYS (загальні теми)](codesys.md)
 
+- [PLC M171/172/173 Machine Expert HVAC](machineexpert_hvac.md)
+
 ## Швидкі старти
 
 - [Основи роботи з UNITY PRO: швидкий старт](faststartm340/README.md)
@@ -69,6 +71,10 @@
 - [Широтно-імпульсне регулювання в ПЛК (PWM)](pwmcontrol/README.md)
 
 
+
+### Організація роботи над проєктом ПЛК
+
+- [Організація роботи над проєктом ПЛК](lifecycle/README.md)
 
 ### Підходи до програмування та налагодження
 
