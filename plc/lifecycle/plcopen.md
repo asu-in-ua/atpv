@@ -3,7 +3,7 @@
 # Настанова PLCopen щодо метрик якості програмного забезпечення
 
 Це переклад настанови 
-PLCopen. Guideline on Software Quality Metrics : PLCopen Training Guidelines. Version 1.0 – Official Release. PLCopen, November 7, 2023. 65 p. URL: [https://www.plcopen.org/application/files/4217/4246/6288/PLCopen_Guideline_Software_Quality_Metrics_version_1.0.pdf](https://www.plcopen.org/application/files/4217/4246/6288/PLCopen_Guideline_Software_Quality_Metrics_version_1.0.pdf?utm_source=chatgpt.com) (дата звернення: 11.12.2026).
+PLCopen. Guideline on Software Quality Metrics : PLCopen Training Guidelines. Version 1.0 – Official Release. PLCopen, November 7, 2023. 65 p. URL: [https://www.plcopen.org/application/files/4217/4246/6288/PLCopen_Guideline_Software_Quality_Metrics_version_1.0.pdf](https://www.plcopen.org/application/files/4217/4246/6288/PLCopen_Guideline_Software_Quality_Metrics_version_1.0.pdf) (дата звернення: 11.12.2026).
 
 ## 1. Мотивація та вступ
 
